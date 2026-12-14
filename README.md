@@ -11,7 +11,7 @@ I’m a third-year student at PDP University building a portfolio in data analyt
 | [SkyAnalyst Flight Data Analysis](https://github.com/wwxln-1/skyAnalyst) | Flight data exploration and visualization in Python. |
 | [Simple Sales Analysis](https://github.com/wwxln-1/simple-sales-analysis) | A Python project exploring sales data. |
 | [Medical Insurance Cost Analysis](https://github.com/wwxln-1/insurance.analysis) | A Jupyter notebook exploring medical insurance costs. |
-| [Netflix Data Analysis](https://github.com/wwxln-1/Gulnoza_data_analyst) | Data cleaning and visualization with Pandas and Matplotlib. |
+| [Sales Data Cleaning](https://github.com/wwxln-1/Sales) | Transaction data cleaning and validation using Pandas and NumPy. |
 
 ## Tools
 
